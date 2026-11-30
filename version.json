@@ -2,8 +2,8 @@
     "version":  "1.3.2",
     "release_date":  "2026-11-29",
     "jar_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/FracturedArchiveHelpers.jar",
-    "jar_sha256":  "D9745C1FED3FD8B24C88655BB86B7E38A9FF735D4273F035E8476DDAA8073495",
+    "jar_sha256":  "D38F7BF14F849986857718860A853EB83077B6CC2AA5B74F03A2BA448C0EA935",
     "exe_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/GoS_Plugins_Setup.exe",
     "server_url":  "https://gos-licenses-api.oskr-vh16.workers.dev",
-    "changelog":  "v1.3.2: Asistente de combate Moia (alertas y radio de Cough/infección, posición del nombre en suelo/cabeza, filtro de Binders del centro y optimizador de Venator Bow)."
+    "changelog":  "v1.3.2: Asistente Moia (infeccion/cough, filtros Binders), Ocellus P1 (conteo 7 grietas y primer tile pegado al boss), Ocellus P2 (prediccion inmediata al cruzar cuadrante), y sonido optimizado de Big Bomb en Bork."
 }
