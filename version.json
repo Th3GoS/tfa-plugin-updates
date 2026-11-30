@@ -1,8 +1,8 @@
-﻿{
+{
     "version":  "1.3.2",
     "release_date":  "2026-11-29",
     "jar_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/FracturedArchiveHelpers.jar",
-    "jar_sha256":  "B4B9A1975B4A8262EB3AC099E1F774660427748724FC59DECA3A11219B560606",
+    "jar_sha256":  "D9745C1FED3FD8B24C88655BB86B7E38A9FF735D4273F035E8476DDAA8073495",
     "exe_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/GoS_Plugins_Setup.exe",
     "server_url":  "https://gos-licenses-api.oskr-vh16.workers.dev",
     "changelog":  "v1.3.2: Asistente de combate Moia (alertas y radio de Cough/infección, posición del nombre en suelo/cabeza, filtro de Binders del centro y optimizador de Venator Bow)."
