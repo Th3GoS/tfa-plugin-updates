@@ -1,9 +1,9 @@
-{
-    "version":  "1.3.2",
-    "release_date":  "2026-11-29",
+﻿{
+    "version":  "1.3.3",
+    "release_date":  "2026-11-30",
     "jar_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/FracturedArchiveHelpers.jar",
-    "jar_sha256":  "D38F7BF14F849986857718860A853EB83077B6CC2AA5B74F03A2BA448C0EA935",
+    "jar_sha256":  "18B4DC1E9D2ABBD16E1EE8AA45F60AAC11F491A13BE9B0E039B554B8041FB506",
     "exe_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/GoS_Plugins_Setup.exe",
     "server_url":  "https://gos-licenses-api.oskr-vh16.workers.dev",
-    "changelog":  "v1.3.2: Asistente Moia (infeccion/cough, filtros Binders), Ocellus P1 (conteo 7 grietas y primer tile pegado al boss), Ocellus P2 (prediccion inmediata al cruzar cuadrante), y sonido optimizado de Big Bomb en Bork."
+    "changelog":  "v1.3.3: Correccion definitiva conteo 7 grietas P1 (agrupacion por oleada y numero unico en casilla pegada al boss)"
 }
