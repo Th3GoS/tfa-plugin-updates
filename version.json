@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "1.3.4",
-    "release_date":  "2026-12-02",
+    "version":  "1.3.5",
+    "release_date":  "2026-12-10",
     "jar_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/FracturedArchiveHelpers.jar",
-    "jar_sha256":  "75AD5B4F2570746B5D2089417C03F0FF4E806AA8AC036B6AB42664C301D2EB8E",
+    "jar_sha256":  "BDD96BCD9F8E93EC3F3BEBCC0E9AC7B59DE9067A066336542C82DF945F4895EF",
     "exe_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/GoS_Plugins_Setup.exe",
     "server_url":  "https://gos-licenses-api.oskr-vh16.workers.dev",
-    "changelog":  "v1.3.4: Interruptor maestro de banners en Moia (sin afectar rezos ni tiles de Cough) y corte inmediato de plugins al vencer o revocar licencia."
+    "changelog":  "v1.3.5: Bloqueo estricto de licencias vencidas en Launcher y plugins, correccion falso positivo chat \u0027Bomb\u0027 en Bork, y sincronizacion exacta 1-7 de grietas en Ocellus P1."
 }
