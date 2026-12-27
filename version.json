@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "1.3.6",
+    "version":  "1.3.7",
     "release_date":  "2026-12-27",
     "jar_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/FracturedArchiveHelpers.jar",
-    "jar_sha256":  "6EC00ACCDB890E55A4DF3E4565654A844B10A1E1220F67C59DAA51E345503476",
+    "jar_sha256":  "4937E5206A5CB42E51427797282F6DB444C034281105CE692E2C3F2BD4398EA5",
     "exe_url":  "https://github.com/Th3GoS/tfa-plugin-updates/releases/latest/download/GoS_Plugins_Setup.exe",
     "server_url":  "https://gos-licenses-api.oskr-vh16.workers.dev",
-    "changelog":  "v1.3.6: Nuevo plugin independiente Drop Ownership Tracker - GoS (diferencia tus drops y los de otros jugadores, proteccion anti-robo en clic derecho y etiquetas en menu Take, sin Party Hub)."
+    "changelog":  "v1.3.7: Efecto 3D Loot Beam personalizable (Modern flama / Light rayo y color configurable) en Drop Ownership Tracker - GoS para cualquier item dropeado por ti sin importar su valor GE."
 }
